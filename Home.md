@@ -14,3 +14,6 @@ https://developers.facebook.com/docs/graph-api/overview
 
 The main page also has agendas and meeting minutes near the bottom of the page:
     https://www.wichita.gov/Council/Pages/default.aspx
+
+Sample agenda doc in PDF Format:
+https://docs.google.com/viewerng/viewer?url=https://granicus_production_attachments.s3.amazonaws.com/wichitaks/dff8c7302aef7a827c09b81310ff11ce0.pdf
