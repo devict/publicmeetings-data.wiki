@@ -17,3 +17,6 @@ The main page also has agendas and meeting minutes near the bottom of the page:
 
 Sample agenda doc in PDF Format:
 https://docs.google.com/viewerng/viewer?url=https://granicus_production_attachments.s3.amazonaws.com/wichitaks/dff8c7302aef7a827c09b81310ff11ce0.pdf
+
+Sample minutes:
+http://wichitaks.granicus.com/MinutesViewer.php?view_id=2&clip_id=3883
