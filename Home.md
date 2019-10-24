@@ -21,7 +21,7 @@ https://docs.google.com/viewerng/viewer?url=https://granicus_production_attachme
 Sample minutes:
 http://wichitaks.granicus.com/MinutesViewer.php?view_id=2&clip_id=3883
 
-USD 259 Meeting Calendar:
+USD 259 BOE Meeting Calendar:
 
 https://www.usd259.org/Page/2471#calendar13328/20191024/month
 
