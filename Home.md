@@ -22,5 +22,7 @@ Sample minutes:
 http://wichitaks.granicus.com/MinutesViewer.php?view_id=2&clip_id=3883
 
 USD 259 Meeting Calendar:
+
 https://www.usd259.org/Page/2471#calendar13328/20191024/month
+
 https://www.usd259.org/cms/lib/KS01906405/Centricity/Domain/622/Meeting%20Calendar/2019-20%20BOE%20Meeting%20Calendar%20-%20Approved%20by%20BOE%20on%2007%2022%202019.pdf
